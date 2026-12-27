@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://akitalabsinc.github.io/Leopard-site/sitemap.xml
